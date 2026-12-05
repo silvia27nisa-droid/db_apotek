@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #f2f4f7; margin: 0; }
+.container { max-width: 900px; margin: 30px auto; background: white; padding: 25px; border-radius: 12px; }
+h1 { color: #0d7a5f; }
+.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; color: white; background: #0d7a5f; text-decoration: none; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th { background: #0d7a5f; color: white; padding: 10px; text-align: left; }
+td { padding: 10px; border-bottom: 1px solid #ddd; }
+input, select { width: 100%; padding: 9px; margin: 6px 0 14px; border: 1px solid #ccc; border-radius: 8px; }
+button { padding: 10px 16px; border: none; border-radius: 8px; background: #0d7a5f; color: white; }
+nav { background: #0d7a5f; padding: 12px; border-radius: 8px; }
+nav a { color: white; margin-right: 15px; text-decoration: none; font-weight: bold; }
